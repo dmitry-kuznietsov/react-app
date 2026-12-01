@@ -2,6 +2,9 @@
 	--main-bg-color: #23272f;
 	--text-color: #fff;
 
+	--btn-bg-color: #383b3f;
+	--btn-text-color: #fff;
+
 	--sans: system-ui, 'Segoe UI', Roboto, sans-serif;
 
 	font: 18px/145% var(--sans);
@@ -34,13 +37,19 @@ a {
 	:root {
 		--main-bg-color: #fff;
 		--text-color: #000;
+
+		--btn-bg-color: #16444f;
+		--btn-text-color: #57c4dc;
 	}
 }
 
-@media (prefers-color-scheme: dark) {
+@media (prefers-color-scheme: light) {
 	:root {
 		--main-bg-color: #23272f;
 		--text-color: #fff;
+
+		--btn-bg-color: #383b3f;
+		--btn-text-color: #fff;
 	}
 
 }

@@ -1,4 +1,4 @@
-import { MainLayout } from './components/MainLayout';
+import { MainLayout } from '@/components/MainLayout';
 import { BrowserRouter, Routes, Route } from 'react-router-dom';
 
 function App() {
