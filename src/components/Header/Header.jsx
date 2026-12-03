@@ -9,7 +9,7 @@ export const Header = () => {
   return (
     <header className={cls.header}>
       <p onClick={() => navigate('/')}>
-        <img src={ReacrLogo} alt="Google Logo" />
+        <img src={ReacrLogo} alt="Logo" />
         <span>ReactCards</span>
       </p>
 

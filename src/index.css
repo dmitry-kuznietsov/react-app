@@ -1,3 +1,11 @@
+@font-face {
+	font-family: 'Cubano';
+	src: url('./src/assets/fonts/Cubano.ttf') format('truetype');
+	font-weight: 400;
+	font-style: normal;
+	font-display: swap;
+}
+
 :root {
 	--main-bg-color: #23272f;
 	--text-color: #fff;
@@ -8,6 +16,7 @@
 	--card-bg-color: #343a46;
 
 	--sans: system-ui, 'Segoe UI', Roboto, sans-serif;
+	--display: 'Cubano', var(--sans);
 
 	font: 18px/145% var(--sans);
 	line-height: 1.45;
@@ -29,6 +38,7 @@
 body {
 	color: var(--text-color);
 	background-color: var(--main-bg-color);
+	font-family: var(--display);
 }
 
 a {
