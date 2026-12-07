@@ -2,6 +2,7 @@ import cls from '@/Pages/HomePage/HomePage.module.css';
 import { API_URL } from '@/constatns';
 import { useState, useEffect } from 'react';
 import { QuestionCardList } from '@/components/QuestionCardList';
+import { Loader } from '@/components/Loader';
 
 export const HomePage = () => {
   const [questions, setQuestions] = useState([]);
@@ -24,6 +25,7 @@ export const HomePage = () => {
 
   return (
     <>
+      <Loader />
       <QuestionCardList cards={questions} />
     </>
   );
