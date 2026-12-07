@@ -1,7 +1,7 @@
 import cls from '@/Pages/HomePage/HomePage.module.css';
-import { QuestionCard } from '@/components/QuestionCard';
 import { API_URL } from '@/constatns';
 import { useState, useEffect } from 'react';
+import { QuestionCardList } from '@/components/QuestionCardList';
 
 export const HomePage = () => {
   const [questions, setQuestions] = useState([]);
@@ -24,11 +24,7 @@ export const HomePage = () => {
 
   return (
     <>
-      {questions.map((card, index) => {
-        return <QuestionCard card={card} key={index} />;
-      })}
-
-      <button onClick={getQuestions}>Get Questions</button>
+      <QuestionCardList cards={questions} />
     </>
   );
 };
