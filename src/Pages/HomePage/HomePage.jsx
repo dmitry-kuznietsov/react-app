@@ -27,7 +27,9 @@ export const HomePage = () => {
 
   return (
     <>
-      <input type="text" value={searchValue} onChange={onSearchValueHandler} />
+      <div className={cls.controlsContainer}>
+        
+      </div>
       {isLoading && <Loader />}
       {error && <p>Error: {error.message}</p>}
       <QuestionCardList cards={questions} />
