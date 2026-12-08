@@ -1,71 +1,70 @@
 @font-face {
-	font-family: 'Cubano';
-	src: url('./src/assets/fonts/Cubano.ttf') format('truetype');
-	font-weight: 400;
-	font-style: normal;
-	font-display: swap;
+  font-family: 'Cubano';
+  src: url('./src/assets/fonts/Cubano.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
 }
 
 :root {
-	--main-bg-color: #23272f;
-	--text-color: #fff;
+  --main-bg-color: #23272f;
+  --text-color: #fff;
 
-	--btn-bg-color: #383b3f;
-	--btn-text-color: #fff;
+  --btn-bg-color: #383b3f;
+  --btn-text-color: #fff;
 
-	--card-bg-color: #343a46;
+  --card-bg-color: #343a46;
 
-	--sans: system-ui, 'Segoe UI', Roboto, sans-serif;
-	--display: 'Cubano', var(--sans);
+  --sans: system-ui, 'Segoe UI', Roboto, sans-serif;
+  --display: 'Cubano', var(--sans);
 
-	font: 18px/145% var(--sans);
-	line-height: 1.45;
-	font-weight: 400;
+  font: 18px/145% var(--sans);
+  line-height: 1.45;
+  font-weight: 400;
 
-	color-scheme: light dark;
-	font-synthesis: none;
-	text-rendering: optimizeLegibility;
-	-webkit-font-smoothing: antialiased;
-	-moz-osx-font-smoothing: grayscale;
+  color-scheme: light dark;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
 }
 
 * {
-	margin: 0;
-	padding: 0;
-	box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
 body {
-	color: var(--text-color);
-	background-color: var(--main-bg-color);
-	font-family: var(--display);
+  color: var(--text-color);
+  background-color: var(--main-bg-color);
+  font-family: var(--display);
 }
 
 a {
-	color: inherit;
+  color: inherit;
 }
 
 @media (prefers-color-scheme: light) {
-	:root {
-		--main-bg-color: #fff;
-		--text-color: #000;
+  :root {
+    --main-bg-color: #fff;
+    --text-color: #000;
 
-		--btn-bg-color: #16444f;
-		--btn-text-color: #57c4dc;
+    --btn-bg-color: #16444f;
+    --btn-text-color: #57c4dc;
 
-		--card-bg-color: #ebedf0;
-	}
+    --card-bg-color: #ebedf0;
+  }
 }
 
 @media (prefers-color-scheme: light) {
-	:root {
-		--main-bg-color: #23272f;
-		--text-color: #fff;
+  :root {
+    --main-bg-color: #23272f;
+    --text-color: #fff;
 
-		--btn-bg-color: #383b3f;
-		--btn-text-color: #fff;
+    --btn-bg-color: #383b3f;
+    --btn-text-color: #fff;
 
-		--card-bg-color: #343a46;
-	}
-
+    --card-bg-color: #343a46;
+  }
 }

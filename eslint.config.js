@@ -18,14 +18,7 @@ export default defineConfig([
       prettier,
     },
     rules: {
-      'prettier/prettier': [
-        'error',
-        {
-          printWidth: 130,
-          tabWidth: 2,
-          singleQuote: true,
-        },
-      ],
+      'prettier/prettier': 'error',
     },
   },
 ]);

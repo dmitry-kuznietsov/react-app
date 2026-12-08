@@ -7,9 +7,11 @@
     "dev": "vite",
     "build": "vite build",
     "lint": "eslint .",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
     "preview": "vite preview",
-	"server": "json-server --watch db.json --port 3001",
-	"server:help": "json-server --help"
+    "server": "json-server --watch db.json --port 3001",
+    "server:help": "json-server --help"
   },
   "dependencies": {
     "react": "^19.3.1",
@@ -27,6 +29,7 @@
     "eslint-plugin-react-refresh": "^0.5.7",
     "globals": "^17.13.0",
     "json-server": "^1.0.0-beta.15",
+    "oxc-transform-react": "^0.156.0",
     "prettier": "^3.10.1",
     "vite": "^8.3.6"
   }

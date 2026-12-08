@@ -1,11 +1,11 @@
 .backdrop {
-	position: fixed;
-	inset: 0;
-	background-color: rgba(0, 0, 0, 0.2);
-	z-index: 1000;
-	display: flex;
-	justify-content: center;
-	align-items: center;
+  position: fixed;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.2);
+  z-index: 1000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
 
 .loader {
@@ -29,14 +29,11 @@
   top: calc(25 * var(--size));
   transform: translateX(-50%);
   background-image:
-    radial-gradient(circle, var(--color-2) 48%, transparent 55%),
-    radial-gradient(circle, var(--color-2) 48%, transparent 55%),
-    radial-gradient(circle, var(--color-1) 30%, transparent 45%),
-    radial-gradient(circle, var(--color-2) 48%, transparent 51%),
+    radial-gradient(circle, var(--color-2) 48%, transparent 55%), radial-gradient(circle, var(--color-2) 48%, transparent 55%),
+    radial-gradient(circle, var(--color-1) 30%, transparent 45%), radial-gradient(circle, var(--color-2) 48%, transparent 51%),
     linear-gradient(var(--color-2) calc(20 * var(--size)), transparent 0),
     linear-gradient(var(--color-3) calc(60 * var(--size)), transparent 0),
-    radial-gradient(circle, var(--color-3) 50%, transparent 51%),
-    radial-gradient(circle, var(--color-3) 50%, transparent 51%);
+    radial-gradient(circle, var(--color-3) 50%, transparent 51%), radial-gradient(circle, var(--color-3) 50%, transparent 51%);
   background-repeat: no-repeat;
   background-size:
     calc(16 * var(--size)) calc(16 * var(--size)),
@@ -66,8 +63,7 @@
   left: -20%;
   top: 0;
   background-image:
-    radial-gradient(circle, var(--color-1) 48%, transparent 50%),
-    radial-gradient(circle, var(--color-1) 48%, transparent 50%);
+    radial-gradient(circle, var(--color-1) 48%, transparent 50%), radial-gradient(circle, var(--color-1) 48%, transparent 50%);
   background-repeat: no-repeat;
   background-size: calc(65 * var(--size)) calc(65 * var(--size));
   background-position:
