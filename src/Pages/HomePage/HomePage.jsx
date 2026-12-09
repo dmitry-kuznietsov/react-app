@@ -4,6 +4,7 @@ import { useState, useEffect } from 'react';
 import { QuestionCardList } from '@/components/QuestionCardList';
 import { Loader } from '@/components/Loader';
 import { useFetch } from '@/hooks/useFetch';
+import { SearchInput } from '@/components/SearchInput';
 
 export const HomePage = () => {
   const [questions, setQuestions] = useState([]);
@@ -28,7 +29,7 @@ export const HomePage = () => {
   return (
     <>
       <div className={cls.controlsContainer}>
-        
+        <SearchInput onChange={onSearchValueHandler} value={searchValue} />
       </div>
       {isLoading && <Loader />}
       {error && <p>Error: {error.message}</p>}
