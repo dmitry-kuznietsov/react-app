@@ -1,45 +1,109 @@
 .controlsContainer {
-    width: 100%;
-    max-width: 600px;
-    margin: 0 auto;
-    padding: 20px 0;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-	gap: 10px;
+  width: 100%;
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 20px 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
 }
 
 .noQuestionsFound {
-    text-align: center;
-    width: fit-content;
-    margin: 0 auto;
+  text-align: center;
+  width: fit-content;
+  margin: 0 auto;
 }
 
 .select {
-    height: 40px;
-    padding: 5px;
-    border-radius: 10px;
-    border: none;
-    outline: none;
-    background-color: var(--card-bg-color);
-    color: var(--text-color);
-    flex-grow: 1;
+  flex: 0 0 190px;
+  height: 40px;
+  padding: 0 38px 0 16px;
+  border: none;
+  border-radius: 20px;
+  background-color: var(--card-bg-color);
+  color: var(--text-color);
+  font: 16px var(--sans);
+  appearance: none;
+  cursor: pointer;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%23aaa' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 16px center;
+}
+
+.select:focus-visible {
+  outline: 2px solid #57c4dc;
+  outline-offset: 2px;
+}
+
+.select,
+.select::picker(select) {
+  appearance: base-select;
+}
+
+.select {
+  align-items: center;
+}
+
+.select::picker-icon,
+.select option::checkmark {
+  display: none;
+}
+
+.select::picker(select) {
+  margin-block: 6px;
+  padding: 6px;
+  border: none;
+  border-radius: 16px;
+  background-color: var(--card-bg-color);
+  color: var(--text-color);
+  box-shadow: 0 6px 20px rgb(0 0 0 / 25%);
+}
+
+.select option {
+  padding: 10px;
+  border-radius: 10px;
+  font: 15px var(--sans);
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.select option:hover {
+  background-color: rgb(255 255 255 / 8%);
+}
+
+.select option:checked {
+  background-color: rgb(87 196 220 / 12%);
+  color: #57c4dc;
 }
 
 .paginationContainer {
-    width: fit-content;
-    max-width: 800px;
-    margin: 0 auto;
-    padding: 10px 10px 25px 10px;
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    align-items: center;
-    gap: 10px;
+  width: fit-content;
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 10px 10px 25px 10px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+
+.paginationButton {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: var(--card-bg-color);
+  color: var(--text-color);
+  font: 16px var(--sans);
 }
 
 @media (max-width: 576px) {
-    .controlsContainer {
-        flex-wrap: wrap-reverse;
-    }
+  .controlsContainer {
+    flex-wrap: wrap-reverse;
+  }
+
+  .select {
+    flex-basis: 100%;
+  }
 }

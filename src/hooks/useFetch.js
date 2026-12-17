@@ -2,7 +2,7 @@ import { delayFn } from '@/helpers/delayFn';
 import { useState } from 'react';
 
 export const useFetch = (callback) => {
-  const [isLoading, setIsLoading] = useState(false);
+  const [isLoading, setIsLoading] = useState(true);
   const [error, setError] = useState('');
 
   const fetchFn = async (arg) => {
