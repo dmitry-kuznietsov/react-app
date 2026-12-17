@@ -7,13 +7,14 @@ import { useFetch } from '@/hooks/useFetch';
 import { SearchInput } from '@/components/SearchInput';
 import { Button } from '@/components/Button';
 
-const DEFAULT_PER_PAGE = 8;
+const DEFAULT_PER_PAGE = 10;
 
 export const HomePage = () => {
   const [searchParams, setSearchParams] = useState(`?_page=1&_per_page=${DEFAULT_PER_PAGE}`);
   const [questions, setQuestions] = useState([]);
   const [searchValue, setSearchValue] = useState('');
   const [sortSelectValue, setSortSelectValue] = useState('');
+  const [countSelectValue, setCountSelectValue] = useState('');
 
   const controlsContainerRef = useRef();
 
@@ -62,19 +63,26 @@ export const HomePage = () => {
   const onSortSelectValueHandler = (e) => {
     setSortSelectValue(e.target.value);
 
-    setSearchParams(`?_page=1&_per_page=${DEFAULT_PER_PAGE}&${e.target.value}`);
+    setSearchParams(`?_page=1&_per_page=${countSelectValue}&${e.target.value}`);
   };
 
   const paginationHandler = (e) => {
     if (e.target.tagName === 'BUTTON') {
-      setSearchParams(`?_page=${e.target.textContent}&_per_page=${DEFAULT_PER_PAGE}&${sortSelectValue}`);
-	  controlsContainerRef.current.scrollIntoView({ behavior: 'smooth' });
+      setSearchParams(`?_page=${e.target.textContent}&_per_page=${countSelectValue}&${sortSelectValue}`);
+      controlsContainerRef.current.scrollIntoView({ behavior: 'smooth' });
     }
+  };
+
+  const onCountSelectValueHandler = (e) => {
+    setCountSelectValue(e.target.value);
+
+    setSearchParams(`?_page=1&_per_page=${e.target.value}&${sortSelectValue}`);
   };
 
   if (isLoading && !questions?.data) {
     return <Loader />;
   }
+
   return (
     <>
       <div className={cls.controlsContainer} ref={controlsContainerRef}>
@@ -87,6 +95,14 @@ export const HomePage = () => {
           <option value="_sort=completed">Completed ASC</option>
           <option value="_sort=-completed">Completed DESC</option>
         </select>
+
+        <select value={countSelectValue} onChange={onCountSelectValueHandler} className={cls.select}>
+          <option value="6">6</option>
+          <option value="10">10</option>
+          <option value="20">20</option>
+          <option value="20">20</option>
+          <option value="100">100</option>
+        </select>
       </div>
 
       {isLoading && <Loader />}
@@ -98,15 +114,17 @@ export const HomePage = () => {
       {!isLoading && !error && filteredQuestions.length === 0 ? (
         <p className={cls.noQuestionsFound}>No questions found</p>
       ) : (
-        <div className={cls.paginationContainer} onClick={paginationHandler}>
-          {paginationContainer.map((value) => {
-            return (
-              <Button key={value} isActive={value === getActivePageNumber()}>
-                {value}
-              </Button>
-            );
-          })}
-        </div>
+        paginationContainer.length > 1 && (
+          <div className={cls.paginationContainer} onClick={paginationHandler}>
+            {paginationContainer.map((value) => {
+              return (
+                <Button key={value} isActive={value === getActivePageNumber()}>
+                  {value}
+                </Button>
+              );
+            })}
+          </div>
+        )
       )}
     </>
   );

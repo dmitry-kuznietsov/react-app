@@ -1,6 +1,6 @@
 .controlsContainer {
   width: 100%;
-  max-width: 600px;
+  max-width: 800px;
   margin: 0 auto;
   padding: 20px 0;
   display: flex;
@@ -16,7 +16,7 @@
 }
 
 .select {
-  flex: 0 0 190px;
+  flex: 0 0 160px;
   height: 40px;
   padding: 0 38px 0 16px;
   border: none;
